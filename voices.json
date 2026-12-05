@@ -1,0 +1,43 @@
+{
+  "defaults": {
+    "american": "p362",
+    "british": "p250"
+  },
+  "voices": {
+  "p362": {
+    "ref": "~/datasets/vctk-corpus/wav48_silence_trimmed/p362/mic1/p362_019_mic1.flac",
+    "language": "English",
+    "desc": "American female (VCTK p362, 29) — default American; clean professional narration"
+  },
+  "p250": {
+    "ref": "~/datasets/vctk-corpus/wav48_silence_trimmed/p250/mic1/p250_023_mic1.flac",
+    "language": "English",
+    "desc": "British female (VCTK p250, SE England) — default British; professional workplace tone"
+  },
+  "p276": {
+    "ref": "~/datasets/vctk-corpus/wav48_silence_trimmed/p276/mic1/p276_023_mic1.flac",
+    "language": "English",
+    "desc": "British female (VCTK p276, Oxford) — RP-leaning"
+  },
+  "p225": {
+    "ref": "~/datasets/vctk-corpus/wav48_silence_trimmed/p225/mic1/p225_021_mic1.flac",
+    "language": "English",
+    "desc": "British female (VCTK p225, Southern England)"
+  },
+  "peach": {
+    "prompt": "voice_samples/peach_clone_prompt.pt",
+    "language": "Chinese",
+    "desc": "Peach — Chinese female (from voice_samples/peach.m4a)"
+  },
+  "ray": {
+    "prompt": "voice_samples/ray_clone_prompt.pt",
+    "language": "Chinese",
+    "desc": "Ray — Chinese male (from voice_samples/ray_reference.wav)"
+  },
+  "chuanchuan": {
+    "prompt": "voice_samples/chuanchuan_clone_prompt.pt",
+    "language": "Chinese",
+    "desc": "Chuanchuan — Chinese (from voice_samples/chuanchuan_reference.wav)"
+  }
+  }
+}

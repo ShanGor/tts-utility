@@ -1,0 +1,10 @@
+/.idea/
+/venv/
+/models/
+/outputs/
+/pyheaders/
+/Qwen3-TTS/
+/video/
+/voice_samples/
+/*.log
+/*.wav
