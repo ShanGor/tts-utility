@@ -10,3 +10,5 @@
 /*.wav
 /run_online_server.sh.bak
 /tts_server.py.qwen-tts-bak
+/.env
+/inputs/

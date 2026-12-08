@@ -24,6 +24,11 @@
     "language": "English",
     "desc": "British female (VCTK p225, Southern England)"
   },
+  "p280": {
+    "ref": "~/datasets/vctk-corpus/wav48_silence_trimmed/p280/mic1/p280_023_mic1.flac",
+    "language": "English",
+    "desc": "French-accented English female (VCTK p280, 25, France) — 'Stephane'"
+  },
   "peach": {
     "prompt": "voice_samples/peach_clone_prompt.pt",
     "language": "Chinese",
